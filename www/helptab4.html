@@ -1,0 +1,14 @@
+<div id="helptab1">
+    <h1 style="text-align: center;">Analyze TCGA Predictions</h1>
+    <hr />
+  <p style="text-align: left;">This panel analyzes the associations between gene alterations (i.e., mutation or high/low expression) and predicted  responses of 9,059 TCGA pan-cancer tumors to 265 FDA-approved or investigational anti-cancer compounds as reported in the original DeepDR publication (<a href="https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-018-0460-9" target="_blank">Chiu <em>et al</em>. <em>BMC Medical Genomics</em> 2019</a>).</p>
+	<p>The user can type and select the symbol of <strong>one gene</strong> to analyze the association between the gene alteration (<u>mut</u>ated vs. wild-type; top 25% <u>high</u> expression vs. others; or bottom 25% <u>low</u> expression vs. others) and the predicted responses to a drug in a pan-cancer or cancer type-specific manner. Our tool also supports the analysis of <strong>two genes</strong> by performing a bivariate analysis comparing drug responses among four sample groups defined by the two genes.&nbsp;</p>
+	
+	
+<p style="text-align:left;"><em><u> <strong>Outputs</strong></u></em></p>
+	<ul>
+<li><strong>Panel 3-1:</strong> Summary of TCGA tumors among sample groups defined by the selected gene(s). A sample group is excluded from the subsequent analysis (<strong>Panel 3-1</strong> and <strong>Panel 3-2</strong>) if it contains less than three samples. The tool only analyzes a gene(s) selection that yields at least two groups with a sufficient number of samples.&nbsp; &nbsp; &nbsp;&nbsp;</li>
+	  <li><strong>Panel 3-2:</strong> Table of drug responses predicted by    DeepDR, together with statistics  comparing to the gene(s) selected.&nbsp;Statistical significance is assessed by  the one-tailed t-test and ANOVA test for the analysis of one and two genes, respectively. For the analysis of one gene, our tool identifies  drugs achieving stronger responses (with more negative log(IC50) values) in the sample group carrying gene alterations (i.e., mutations, high expression, or low expression). For the analysis of two genes, it searches for drugs showing varying responses among groups.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</li>
+	  <li><strong>Panel 3-3:</strong> Box plot of the drug selected from <strong>Panel 3-2</strong> across sample groups.&nbsp;Using the download button, a user can download the table of all samples with their group labels and predicted log(IC50) values&nbsp;for downstream analysis.</li>
+	
+</div>
